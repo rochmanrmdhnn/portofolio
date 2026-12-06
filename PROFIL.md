@@ -47,6 +47,7 @@ ada yang bertentangan dengan berkas lain, berkas ini yang benar.
 | PT PKSS — PrimaSejahtera (HRIS 50.000+ pengguna) | perusahaan jasa SDM nasional | a national HR services company |
 | Kolegium Dokter (dashboard keanggotaan) | kolegium dokter nasional | a national doctors' college |
 | Hegemoni Group | grup kecantikan multi-brand | a multi-brand beauty group |
+| IDGroup | perusahaan teknologi identitas | an identity technology company |
 | ADR Medika (PT Anggi Darta Raksita) | perusahaan layanan kesehatan kerja | an occupational health services company |
 | Marsya Hairdesign | sebuah salon rambut | a hair salon |
 
@@ -59,11 +60,15 @@ GitHub memakai alias umum supaya tautannya tidak memuat nama klien.
 
 - Nama lengkap: Rochman Ramadhani Chiefto Irawan, S.Kom. Panggilan: Oman. Jakarta. Lahir 12 Desember 2001.
 - Posisi: Forward Deployed Engineer dan Product Engineer — membantu pemilik bisnis Indonesia tumbuh dengan AI dan sistem.
-- Peran sekarang: Founder & Product Engineer, Skolain (PT Inovasi Mitra Konsultan); Technology Partner,
-  Hegemoni Group (grup kecantikan multi-brand); AI Learning Partner untuk pemilik bisnis (Coach Rheo, sejak
-  Agustus 2026).
-- Kerja bareng Coach Rheo disebut **AI Learning Partner** / "belajar AI bareng", bukan "AI Advisor", "AI Coaching",
-  atau "AI Training": kesannya kolaborasi sesama, bukan menggurui.
+- Peran sekarang: Founder & Product Engineer, Skolain (PT Inovasi Mitra Konsultan); Engineering Manager & AI Trainer,
+  IDGroup (teknologi identitas untuk bank, instansi pemerintah, dan operator telekomunikasi; sejak Desember 2026);
+  Technology Partner & AI Trainer, Hegemoni Group (grup kecantikan multi-brand, sejak Mei 2026); AI Trainer untuk
+  Coach Rheo (doatrto.com, sejak Agustus 2026).
+- **AI Trainer** (keputusan pemilik 7 Desember 2026, menggantikan "AI Learning Partner") ditulis dari sudut pandang
+  Forward Deployed Engineer: Oman masuk ke bisnisnya, membedah pekerjaan yang berulang, membangun alur kerja AI untuk
+  menyelesaikannya, lalu melatih pemilik dan timnya sampai bisa membangun dan mengubahnya sendiri. Dua hasil itu
+  selalu disebut bersama: pekerjaan berulangnya beres, dan pemiliknya ikut naik level. "AI Learning Partner",
+  "belajar AI bareng", "AI Advisor", dan "AI Coaching" tidak dipakai lagi.
 - Hub tautan: **omanlabs.tech**. Email rochmanramadhani12@gmail.com · WhatsApp +62 813 8103 9158.
 - CV (judul keduanya "Forward Deployed Engineer · Product Engineer · Tech Founder"):
   `assets/CV_Rochman_Ramadhani_Product_Engineer.pdf` (Indonesia; nama lama `…_Product_Owner.pdf` dialihkan 301) dan
@@ -107,9 +112,9 @@ GitHub memakai alias umum supaya tautannya tidak memuat nama klien.
 | Des 2024 – Des 2025 | BRI — New Delivery System (NDS), kembali | Senior Software Engineer |
 | Jul 2025 – Mei 2026 | PT Mastah Digital Teknologi | Engineering Manager, paruh waktu (part-time), hybrid |
 | 2026 | Kolegium Dokter — dashboard keanggotaan (dilingkup 150.000 dokter umum) | Product Engineer |
-| Mei 2026 – sekarang | Hegemoni Group — grup kecantikan multi-brand | Technology Partner |
+| Mei 2026 – sekarang | Hegemoni Group — grup kecantikan multi-brand | Technology Partner & AI Trainer |
 | Jun 2026 – sekarang | Skolain | Founder & Product Engineer |
-| Agt 2026 – sekarang | Belajar AI bareng pemilik bisnis (Coach Rheo, doatrto.com) | AI Learning Partner |
+| Agt 2026 – sekarang | Coach Rheo (doatrto.com dan beberapa unit bisnis lain): pekerjaan berulang di bisnisnya diselesaikan dengan alur kerja AI, Coach Rheo dilatih sampai bisa membangun dan mengubahnya sendiri | AI Trainer |
 | 12–13 Agt 2026 | Seminar SMK Jakarta Pusat 1 × TechPedia | Pemateri |
 | Sep 2026 – sekarang | ADR Medika (PT Anggi Darta Raksita): aplikasi penawaran internal untuk tim sales (produksi sejak 21 Sep 2026) dan situs publik tiga bahasa adr-medika.co.id (produksi sejak 25 Sep 2026); form inquiry di situs masuk ke aplikasi | Product Engineer |
 | Sejak Sep 2026 | Marsya Hairdesign: situs salon marsyahairdesign.id (Astro, Directus); harga, foto, dan jurnal diedit pemilik salon lalu terbit ulang lewat satu tombol Publish | Product Engineer |
@@ -118,6 +123,7 @@ GitHub memakai alias umum supaya tautannya tidak memuat nama klien.
 | Nov 2026 – sekarang | Kolegium Dokter: riset dan desain platform pengganti situs lama (Pengumuman, Keanggotaan, Event, LMS). Status: kode belum dibangun | Product Engineer |
 | Nov 2026 – sekarang | SIM Faskes: riset dan spesifikasi sistem klinik dan apotek dari satu data. Status: belum ada kode | Product Engineer |
 | Nov 2026 | PT Kharisma Andal Raya: sistem merek dan situs perusahaan, kharisma-andal-raya.pages.dev | Merek dan situs |
+| Des 2026 – sekarang | IDGroup — teknologi identitas (perangkat, AI biometrik, infrastruktur) untuk bank, instansi pemerintah, dan operator telekomunikasi; menyusun standar engineering tim dan melatih tim memakai AI dalam development | Engineering Manager & AI Trainer |
 
 Sistem HSE Siloam International Hospitals (Software Architect, 6 engineer, 500+ pengguna harian) dan HRIS
 PrimaSejahtera untuk PT PKSS (50.000+ pengguna) belum bertanggal di CV maupun landing.
@@ -164,6 +170,15 @@ Migrasi Go di Telkom OCA:
 - Efisiensi Go vs Node.js bergantung pada beban kerja, implementasi, dan arsitektur. Jangan memublikasikan
   angka benchmark umum sebagai hasil proyek atau menjanjikan penghematan tanpa pengukuran.
 
+AI Trainer untuk Coach Rheo:
+
+- ID: Masuk ke operasional bisnis Coach Rheo sebagai Forward Deployed Engineer: membedah pekerjaan yang berulang,
+  membangun alur kerja AI untuk menyelesaikannya, dan melatih Coach Rheo sampai bisa membangun dan mengubahnya sendiri.
+- EN: Working inside Coach Rheo's businesses as a forward deployed engineer: take apart the work that repeats, build
+  AI workflows that solve it, and train Coach Rheo until he can build and change them himself.
+- Versi umum (bio, README GitHub): "AI Trainer to business owners: I solve the work that repeats in their business
+  with AI workflows, and train the owner until they can build and change those workflows themselves".
+
 ## Bio (v4)
 
 | Platform | Nama tampilan | Bio |
@@ -199,7 +214,7 @@ About:
 > • Took Skolain, my school platform, from zero to 1,600+ active users
 > • Grew an engineering team from 7 to 30+
 >
-> Today I'm the founder and product engineer of Skolain, Technology Partner at a multi-brand beauty group, and an AI learning partner to business owners: we find the use cases that actually pay off, build AI-assisted workflows together, and I stay until the team runs them on its own.
+> Today I'm the founder and product engineer of Skolain, Engineering Manager and AI Trainer at IDGroup, Technology Partner and AI Trainer at a multi-brand beauty group, and AI Trainer for Coach Rheo's businesses. As an AI trainer I work the way a forward deployed engineer does: I go into the business, take apart the work that repeats, build AI workflows that solve it, and train the owner and team until they can build and change those workflows themselves.
 >
 > It started at vocational school: 1st place at the SEAMEO SEAMOLEC Southeast Asia Creative Camp 2019 with Smart Green Garden, an automatic IoT plant-watering system; 1st place at Kamp Kreatif SMK Indonesia 2019 (Ministry of Education) with Ngajar, a two-way classroom app; and 1st place at PermataYouthPreneur 2020 with Bayar, a fintech app.
 >
