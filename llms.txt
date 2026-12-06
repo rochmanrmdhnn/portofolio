@@ -4,7 +4,7 @@
 
 Key facts, all documented on the landing page:
 
-- Founder & Product Engineer, Skolain (since June 2026): five school modules in one workflow, 1,600+ active users.
+- Founder, Skolain (since June 2026): five school modules in one workflow, 1,600+ active users.
 - Engineering Manager and AI Trainer, IDGroup (since December 2026), an identity technology company (devices, biometric AI and infrastructure) serving banks, government agencies and telecommunication operators: sets the team's engineering standard and trains the team to use AI in development.
 - AI Trainer for Coach Rheo (doatrto.com and several other businesses, since August 2026): works inside his operations as a forward deployed engineer, takes apart the work that repeats, builds AI workflows that solve it, and trains Coach Rheo until he can build and change them himself. Technology Partner and AI Trainer at a multi-brand beauty group since May 2026.
 - Contracted three times by PT Bank Rakyat Indonesia (BRI): Backend Developer on New Delivery System (NDS) and QLOLA (wholesale digital banking), then Senior Software Engineer on NDS (December 2022 to December 2025).
