@@ -84,7 +84,10 @@ const PERSON = {
   image: "https://omanlabs.tech/assets/profile.jpg",
   email: "mailto:rochmanramadhani12@gmail.com",
   address: { "@type": "PostalAddress", addressLocality: "Jakarta", addressCountry: "ID" },
-  worksFor: { "@type": "Organization", name: "Skolain", url: "https://skolain.id" },
+  worksFor: [
+    { "@type": "Organization", name: "Skolain", url: "https://skolain.id" },
+    { "@type": "Organization", name: "IDGroup", url: "https://www.idgroup.co.id" },
+  ],
   alumniOf: [
     { "@type": "CollegeOrUniversity", name: "Binus University (BINUS Online Learning)" },
     { "@type": "HighSchool", name: "SMK Negeri 26 Jakarta" },
