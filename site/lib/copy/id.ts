@@ -202,7 +202,7 @@ export const ID: Copy = {
   now: {
     head: ["Yang saya kerjakan ", "sekarang."],
     skolain: {
-      role: "Founder & Product Engineer · sejak Juni 2026",
+      role: "Founder · sejak Juni 2026",
       body: "Produk pertama yang saya dirikan sendiri: CBT, LMS, kehadiran, manajemen sekolah, dan e-learning dalam satu alur kerja. Dibangun dan diuji langsung di kelas SMK Jakarta Pusat 1. SMKS YP 17 Baradatu di Lampung menemukannya lewat media sosial, lalu berlangganan sampai sekarang.",
       big: "1.600+",
       bigLabel: "pengguna aktif: guru, siswa, dan operator",

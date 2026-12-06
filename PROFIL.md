@@ -16,8 +16,8 @@ ada yang bertentangan dengan berkas lain, berkas ini yang benar.
   Detailnya cukup ditunjuk ke LinkedIn atau omanlabs.tech. Di README GitHub, Hegemoni ditulis
   "Technology Partner at a multi-brand beauty group". Cara menyebutnya mengikuti tabel di bawah.
 - Nama berkas aset tetap netral (`hse-rs.mp4`, `pdc-01.jpg`, …); yang memuat nama asli hanya teks, alt, dan keterangan.
-- **Peran Oman sendiri: Product Engineer, bukan Product Owner** — Skolain (Founder & Product Engineer), FRAMES,
-  dan Kolegium Dokter. Istilah keterampilan umum seperti "product discovery" tetap boleh.
+- **Peran Oman sendiri: Product Engineer, bukan Product Owner** — FRAMES dan Kolegium Dokter; di Skolain perannya
+  Founder. Istilah keterampilan umum seperti "product discovery" tetap boleh.
 - **Migrasi Telkom OCA tidak diberi angka.** Tidak ada persentase penghematan maupun angka benchmark; pakai
   kalimat kualitatif di bagian "Kalimat baku" di bawah.
 - Institusi pemerintah, kampus, sekolah, mitra advisory, dan startup boleh disebut di mana pun.
@@ -60,7 +60,7 @@ GitHub memakai alias umum supaya tautannya tidak memuat nama klien.
 
 - Nama lengkap: Rochman Ramadhani Chiefto Irawan, S.Kom. Panggilan: Oman. Jakarta. Lahir 12 Desember 2001.
 - Posisi: Forward Deployed Engineer dan Product Engineer — membantu pemilik bisnis Indonesia tumbuh dengan AI dan sistem.
-- Peran sekarang: Founder & Product Engineer, Skolain (PT Inovasi Mitra Konsultan); Engineering Manager & AI Trainer,
+- Peran sekarang: Founder, Skolain (PT Inovasi Mitra Konsultan); Engineering Manager & AI Trainer,
   IDGroup (teknologi identitas untuk bank, instansi pemerintah, dan operator telekomunikasi; sejak Desember 2026);
   Technology Partner & AI Trainer, Hegemoni Group (grup kecantikan multi-brand, sejak Mei 2026); AI Trainer untuk
   Coach Rheo (doatrto.com, sejak Agustus 2026).
@@ -69,6 +69,8 @@ GitHub memakai alias umum supaya tautannya tidak memuat nama klien.
   menyelesaikannya, lalu melatih pemilik dan timnya sampai bisa membangun dan mengubahnya sendiri. Dua hasil itu
   selalu disebut bersama: pekerjaan berulangnya beres, dan pemiliknya ikut naik level. "AI Learning Partner",
   "belajar AI bareng", "AI Advisor", dan "AI Coaching" tidak dipakai lagi.
+- Peran di **Skolain** ditulis "Founder" saja (keputusan pemilik 7 Desember 2026), tanpa tambahan apa pun seperti
+  "& Product Engineer".
 - Hub tautan: **omanlabs.tech**. Email rochmanramadhani12@gmail.com · WhatsApp +62 813 8103 9158.
 - CV (judul keduanya "Forward Deployed Engineer · Product Engineer · Tech Founder"):
   `assets/CV_Rochman_Ramadhani_Product_Engineer.pdf` (Indonesia; nama lama `…_Product_Owner.pdf` dialihkan 301) dan
@@ -113,7 +115,7 @@ GitHub memakai alias umum supaya tautannya tidak memuat nama klien.
 | Jul 2025 – Mei 2026 | PT Mastah Digital Teknologi | Engineering Manager, paruh waktu (part-time), hybrid |
 | 2026 | Kolegium Dokter — dashboard keanggotaan (dilingkup 150.000 dokter umum) | Product Engineer |
 | Mei 2026 – sekarang | Hegemoni Group — grup kecantikan multi-brand | Technology Partner & AI Trainer |
-| Jun 2026 – sekarang | Skolain | Founder & Product Engineer |
+| Jun 2026 – sekarang | Skolain | Founder |
 | Agt 2026 – sekarang | Coach Rheo (doatrto.com dan beberapa unit bisnis lain): pekerjaan berulang di bisnisnya diselesaikan dengan alur kerja AI, Coach Rheo dilatih sampai bisa membangun dan mengubahnya sendiri | AI Trainer |
 | 12–13 Agt 2026 | Seminar SMK Jakarta Pusat 1 × TechPedia | Pemateri |
 | Sep 2026 – sekarang | ADR Medika (PT Anggi Darta Raksita): aplikasi penawaran internal untuk tim sales (produksi sejak 21 Sep 2026) dan situs publik tiga bahasa adr-medika.co.id (produksi sejak 25 Sep 2026); form inquiry di situs masuk ke aplikasi | Product Engineer |
@@ -214,7 +216,7 @@ About:
 > • Took Skolain, my school platform, from zero to 1,600+ active users
 > • Grew an engineering team from 7 to 30+
 >
-> Today I'm the founder and product engineer of Skolain, Engineering Manager and AI Trainer at IDGroup, Technology Partner and AI Trainer at a multi-brand beauty group, and AI Trainer for Coach Rheo's businesses. As an AI trainer I work the way a forward deployed engineer does: I go into the business, take apart the work that repeats, build AI workflows that solve it, and train the owner and team until they can build and change those workflows themselves.
+> Today I'm the founder of Skolain, Engineering Manager and AI Trainer at IDGroup, Technology Partner and AI Trainer at a multi-brand beauty group, and AI Trainer for Coach Rheo's businesses. As an AI trainer I work the way a forward deployed engineer does: I go into the business, take apart the work that repeats, build AI workflows that solve it, and train the owner and team until they can build and change those workflows themselves.
 >
 > It started at vocational school: 1st place at the SEAMEO SEAMOLEC Southeast Asia Creative Camp 2019 with Smart Green Garden, an automatic IoT plant-watering system; 1st place at Kamp Kreatif SMK Indonesia 2019 (Ministry of Education) with Ngajar, a two-way classroom app; and 1st place at PermataYouthPreneur 2020 with Bayar, a fintech app.
 >

@@ -202,7 +202,7 @@ export const EN: Copy = {
   now: {
     head: ["What I'm working on ", "now."],
     skolain: {
-      role: "Founder & Product Engineer · since June 2026",
+      role: "Founder · since June 2026",
       body: "The first product I founded myself: computer-based testing, an LMS, attendance, school management, and e-learning in one school workflow. Built and tested in real classrooms at SMK Jakarta Pusat 1. SMKS YP 17 Baradatu, a school in Lampung, found it through our social media and has subscribed ever since.",
       big: "1,600+",
       bigLabel: "active users: teachers, students, and operators",
