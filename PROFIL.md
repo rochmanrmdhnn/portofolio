@@ -105,8 +105,8 @@ GitHub memakai alias umum supaya tautannya tidak memuat nama klien.
 | Okt – Des 2020 | FRAMES v1 — aplikasi Android penilaian kelelahan pilot (Laravel, Kotlin) | Product Engineer |
 | Jun 2022 – Agt 2026 | Binus Online Learning, S.Kom. Sistem Informasi, IPK 3,85, Magna Cum Laude | Mahasiswa |
 | Des 2022 – Des 2023 | BRI — New Delivery System (NDS) | Backend Developer |
-| Des 2022 – Feb 2026 | PT Infobit Unixa Komputasi — Prima Super App | Technical Lead, freelance paruh waktu |
-| Feb 2023 – Feb 2024 | PT Prima Avza Solusindo — EIS Kemendagri, E-Database, ZISWAF | Backend Engineer, freelance paruh waktu |
+| Des 2022 – Feb 2026 | PT Infobit Unixa Komputasi — Prima Super App | Software Engineer, freelance paruh waktu |
+| Feb 2023 – Feb 2024 | PT Prima Avza Solusindo — EIS Kemendagri, E-Database, ZISWAF | Software Engineer, freelance paruh waktu |
 | Des 2023 – Agt 2024 | BRI — QLOLA (wholesale digital banking), integrasi Perum Bulog | Backend Developer |
 | Jan – Apr 2024 | KLHK — SPARING & CEMS | Konsultan teknis |
 | Mar 2024 | FRAMES v2 — FKUI × Garuda Indonesia Training Center, rilis 7 Maret 2024 (Kotlin, MVVM) | Product Engineer |

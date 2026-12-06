@@ -163,7 +163,7 @@ export const ID: Copy = {
         year: "2022",
         range: "2022 sampai 2023",
         title: "Masuk bank. Tiga penugasan jalan bersamaan.",
-        body: "New Delivery System di BRI, Technical Lead Prima Super App di Infobit, dan sistem sektor pemerintahan untuk Kementerian Dalam Negeri. Tahun yang sama saya mulai kuliah Sistem Informasi di Binus, kelas online, sambil kerja penuh waktu.",
+        body: "New Delivery System di BRI, Software Engineer untuk Prima Super App di Infobit, dan sistem sektor pemerintahan untuk Kementerian Dalam Negeri. Tahun yang sama saya mulai kuliah Sistem Informasi di Binus, kelas online, sambil kerja penuh waktu.",
       },
       {
         year: "2024",

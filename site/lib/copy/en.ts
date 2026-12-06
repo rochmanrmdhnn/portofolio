@@ -163,7 +163,7 @@ export const EN: Copy = {
         year: "2022",
         range: "2022 to 2023",
         title: "Into banking, with three engagements at once.",
-        body: "The New Delivery System at BRI, Technical Lead for Prima Super App at Infobit, and government systems for the Ministry of Home Affairs. The same year I started an online Information Systems degree at Binus while working full time.",
+        body: "The New Delivery System at BRI, Software Engineer on Prima Super App at Infobit, and government systems for the Ministry of Home Affairs. The same year I started an online Information Systems degree at Binus while working full time.",
       },
       {
         year: "2024",
