@@ -221,3 +221,22 @@ About:
 > It started at vocational school: 1st place at the SEAMEO SEAMOLEC Southeast Asia Creative Camp 2019 with Smart Green Garden, an automatic IoT plant-watering system; 1st place at Kamp Kreatif SMK Indonesia 2019 (Ministry of Education) with Ngajar, a two-way classroom app; and 1st place at PermataYouthPreneur 2020 with Bayar, a fintech app.
 >
 > Running a business and wondering where AI actually fits? DM me to chat, or see the work at omanlabs.tech.
+
+Bagian lain (diisi 7 Des 2026):
+
+- Top skills: Artificial Intelligence (AI), Product Engineering, Engineering Management, Go (Programming Language),
+  Software Architecture.
+- Tombol kustom "View my portfolio" → omanlabs.tech. Contact info: omanlabs.tech (Portfolio), skolain.id (Company).
+- Featured: tautan omanlabs.tech dan skolain.id.
+- Services (contact for pricing, Jakarta + remote, Open Profile menyala): IT Consulting, Custom Software Development,
+  Web Development, Mobile Application Development, Cloud Application Development, Corporate Training. Deskripsinya:
+
+> I help business owners in Indonesia put AI and well-built systems to work: finding the repetitive work worth automating, building the system with your team, and staying until your people can run it themselves. 6+ years building for BRI, Telkom Indonesia, Siloam International Hospitals, ministries and schools. Founder of Skolain. Projects and evidence: omanlabs.tech
+
+- Banner: papan hijau `--board` dengan aksen kuning, teks "I help business owners grow with AI and well-built
+  systems." dan BRI · Telkom Indonesia · Siloam Hospitals · PT PKSS · KLHK.
+- Projects: ditambah SPARING & CEMS, ADR Medika, Marsya, Kolegium, FRAMES 2026 (staging), Koperasi by Erat
+  (staging), Siloam HSE dan HRIS PKSS (tanpa tanggal). Proyek lama ditulis ulang ringkas.
+- Honors: penghargaan BRI "Support System" (Mar 2025) ditambahkan; lima penghargaan SMK ditulis ulang ringkas,
+  tautan sertifikat tetap.
+- Languages: Indonesian (native). Bahasa Inggris belum diisi karena tingkatnya belum dipastikan pemilik.
