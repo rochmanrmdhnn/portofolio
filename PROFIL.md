@@ -201,7 +201,7 @@ LinkedIn boleh menyebut nama klien.
 
 Headline:
 
-> Forward Deployed Engineer & Product Engineer | I help business owners grow with AI & systems | Founder, Skolain | Technology Partner, a multi-brand beauty group | 6+ yrs in banking, health, gov & education 🇮🇩🇵🇸
+> I help business owners grow with AI & systems | Founder, Skolain | Engineering Manager & AI Trainer, IDGroup | Forward Deployed Engineer | 6+ yrs building for BRI, Telkom & Siloam 🇮🇩🇵🇸
 
 About:
 
