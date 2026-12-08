@@ -87,7 +87,7 @@ const PERSON = {
   worksFor: [
     { "@type": "Organization", name: "Skolain", url: "https://skolain.id" },
     { "@type": "Organization", name: "IDLINK", legalName: "PT IDLINK Nusantara Terpadu", url: "https://www.idlink.co.id" },
-    { "@type": "Organization", name: "IDGroup", url: "https://www.idgroup.co.id" },
+    { "@type": "Organization", name: "IDGroup", url: "https://id-group.co.id" },
   ],
   alumniOf: [
     { "@type": "CollegeOrUniversity", name: "Binus University (BINUS Online Learning)" },

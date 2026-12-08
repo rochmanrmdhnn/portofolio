@@ -62,13 +62,15 @@ GitHub memakai alias umum supaya tautannya tidak memuat nama klien.
 - Posisi: Forward Deployed Engineer dan Product Engineer — membantu pemilik bisnis Indonesia tumbuh dengan AI dan sistem.
 - Peran sekarang: Founder, Skolain (PT Inovasi Mitra Konsultan); Interim CTO, IDLINK (PT IDLINK Nusantara Terpadu,
   teknologi identitas untuk bank, instansi pemerintah, dan operator telekomunikasi; sejak Desember 2026) dan
-  IT Manager, IDGroup (grup di balik IDLINK dan IDPAY; sejak Desember 2026); Technology Partner & AI Trainer,
+  IT & AI Manager, IDGroup (grup di balik IDLINK dan IDPAY; sejak Desember 2026); Technology Partner & AI Trainer,
   Hegemoni Group (grup kecantikan multi-brand, sejak Mei 2026); AI Trainer untuk Coach Rheo (doatrto.com, sejak
   Agustus 2026).
-- **Interim CTO di IDLINK dan IT Manager di IDGroup** (keputusan pemilik 8 Desember 2026, menggantikan
-  "Engineering Manager & AI Trainer, IDGroup"). Di LinkedIn ditulis dua entri: "Interim Chief Technology Officer" di
-  PT. IDLINK NUSANTARA TERPADU dan "IT Manager" di IDGroup; headline memakai "Interim CTO, IDLINK". Melatih tim memakai
-  AI tetap disebut di deskripsi, tidak di jabatan.
+- **Interim CTO di IDLINK dan IT & AI Manager di IDGroup** (keputusan pemilik 8 Desember 2026, menggantikan
+  "Engineering Manager & AI Trainer, IDGroup"; disesuaikan 9 Desember 2026 dengan kartu nama dari Pak Adrian:
+  "Chief Technical Officer" di IDLINK dan "IT & AI Manager" di IDGroup). Di LinkedIn ditulis dua entri: "Interim
+  Chief Technical Officer" di PT. IDLINK NUSANTARA TERPADU dan "IT & AI Manager" di IDGroup; headline memakai
+  "Interim CTO, IDLINK". "Interim" tetap dipakai sampai jabatan permanen resmi, atas keputusan pemilik. Email kerja
+  utama pindah ke domain id-group.co.id; email kerja tidak ditulis di materi publik.
 - **AI Trainer** (keputusan pemilik 7 Desember 2026, menggantikan "AI Learning Partner") ditulis dari sudut pandang
   Forward Deployed Engineer: Oman masuk ke bisnisnya, membedah pekerjaan yang berulang, membangun alur kerja AI untuk
   menyelesaikannya, lalu melatih pemilik dan timnya sampai bisa membangun dan mengubahnya sendiri. Dua hasil itu
@@ -131,7 +133,7 @@ GitHub memakai alias umum supaya tautannya tidak memuat nama klien.
 | Nov 2026 – sekarang | SIM Faskes: riset dan spesifikasi sistem klinik dan apotek dari satu data. Status: belum ada kode | Product Engineer |
 | Nov 2026 | PT Kharisma Andal Raya: sistem merek dan situs perusahaan, kharisma-andal-raya.pages.dev | Merek dan situs |
 | Des 2026 – sekarang | IDLINK (PT IDLINK Nusantara Terpadu) — teknologi identitas (perangkat, AI biometrik, infrastruktur) untuk bank, instansi pemerintah, dan operator telekomunikasi; memegang seluruh teknologi IDLINK termasuk keputusan teknis bersama klien, menyusun standar engineering tim, dan melatih tim memakai AI dalam development | Interim CTO |
-| Des 2026 – sekarang | IDGroup — grup di balik IDLINK dan IDPAY; IT grup: infrastruktur cloud, source code, dan keamanan | IT Manager |
+| Des 2026 – sekarang | IDGroup — grup di balik IDLINK dan IDPAY; IT grup: infrastruktur cloud, source code, keamanan, dan adopsi AI | IT & AI Manager |
 
 Sistem HSE Siloam International Hospitals (Software Architect, 6 engineer, 500+ pengguna harian) dan HRIS
 PrimaSejahtera untuk PT PKSS (50.000+ pengguna) belum bertanggal di CV maupun landing.
@@ -222,7 +224,7 @@ About:
 > • Took Skolain, my school platform, from zero to 1,600+ active users
 > • Grew an engineering team from 7 to 30+
 >
-> Today I'm Interim CTO at IDLINK and IT Manager at IDGroup, the group behind IDLINK and IDPAY. I'm also the founder of Skolain, Technology Partner and AI Trainer at a multi-brand beauty group, and AI Trainer for Coach Rheo's businesses. As an AI trainer I work the way a forward deployed engineer does: I go into the business, take apart the work that repeats, build AI workflows that solve it, and train the owner and team until they can build and change those workflows themselves.
+> Today I'm Interim CTO at IDLINK and IT & AI Manager at IDGroup, the group behind IDLINK and IDPAY. I'm also the founder of Skolain, Technology Partner and AI Trainer at a multi-brand beauty group, and AI Trainer for Coach Rheo's businesses. As an AI trainer I work the way a forward deployed engineer does: I go into the business, take apart the work that repeats, build AI workflows that solve it, and train the owner and team until they can build and change those workflows themselves.
 >
 > It started at vocational school: 1st place at the SEAMEO SEAMOLEC Southeast Asia Creative Camp 2019 with Smart Green Garden, an automatic IoT plant-watering system; 1st place at Kamp Kreatif SMK Indonesia 2019 (Ministry of Education) with Ngajar, a two-way classroom app; and 1st place at PermataYouthPreneur 2020 with Bayar, a fintech app.
 >
