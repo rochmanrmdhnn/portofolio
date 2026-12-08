@@ -47,7 +47,7 @@ ada yang bertentangan dengan berkas lain, berkas ini yang benar.
 | PT PKSS — PrimaSejahtera (HRIS 50.000+ pengguna) | perusahaan jasa SDM nasional | a national HR services company |
 | Kolegium Dokter (dashboard keanggotaan) | kolegium dokter nasional | a national doctors' college |
 | Hegemoni Group | grup kecantikan multi-brand | a multi-brand beauty group |
-| IDGroup | perusahaan teknologi identitas | an identity technology company |
+| IDGroup, termasuk PT IDLINK Nusantara Terpadu (IDLINK) | perusahaan teknologi identitas | an identity technology company |
 | ADR Medika (PT Anggi Darta Raksita) | perusahaan layanan kesehatan kerja | an occupational health services company |
 | Marsya Hairdesign | sebuah salon rambut | a hair salon |
 
@@ -60,10 +60,15 @@ GitHub memakai alias umum supaya tautannya tidak memuat nama klien.
 
 - Nama lengkap: Rochman Ramadhani Chiefto Irawan, S.Kom. Panggilan: Oman. Jakarta. Lahir 12 Desember 2001.
 - Posisi: Forward Deployed Engineer dan Product Engineer — membantu pemilik bisnis Indonesia tumbuh dengan AI dan sistem.
-- Peran sekarang: Founder, Skolain (PT Inovasi Mitra Konsultan); Engineering Manager & AI Trainer,
-  IDGroup (teknologi identitas untuk bank, instansi pemerintah, dan operator telekomunikasi; sejak Desember 2026);
-  Technology Partner & AI Trainer, Hegemoni Group (grup kecantikan multi-brand, sejak Mei 2026); AI Trainer untuk
-  Coach Rheo (doatrto.com, sejak Agustus 2026).
+- Peran sekarang: Founder, Skolain (PT Inovasi Mitra Konsultan); Interim CTO, IDLINK (PT IDLINK Nusantara Terpadu,
+  teknologi identitas untuk bank, instansi pemerintah, dan operator telekomunikasi; sejak Desember 2026) dan
+  IT Manager, IDGroup (grup di balik IDLINK dan IDPAY; sejak Desember 2026); Technology Partner & AI Trainer,
+  Hegemoni Group (grup kecantikan multi-brand, sejak Mei 2026); AI Trainer untuk Coach Rheo (doatrto.com, sejak
+  Agustus 2026).
+- **Interim CTO di IDLINK dan IT Manager di IDGroup** (keputusan pemilik 8 Desember 2026, menggantikan
+  "Engineering Manager & AI Trainer, IDGroup"). Di LinkedIn ditulis dua entri: "Interim Chief Technology Officer" di
+  PT. IDLINK NUSANTARA TERPADU dan "IT Manager" di IDGroup; headline memakai "Interim CTO, IDLINK". Melatih tim memakai
+  AI tetap disebut di deskripsi, tidak di jabatan.
 - **AI Trainer** (keputusan pemilik 7 Desember 2026, menggantikan "AI Learning Partner") ditulis dari sudut pandang
   Forward Deployed Engineer: Oman masuk ke bisnisnya, membedah pekerjaan yang berulang, membangun alur kerja AI untuk
   menyelesaikannya, lalu melatih pemilik dan timnya sampai bisa membangun dan mengubahnya sendiri. Dua hasil itu
@@ -125,7 +130,8 @@ GitHub memakai alias umum supaya tautannya tidak memuat nama klien.
 | Nov 2026 – sekarang | Kolegium Dokter: riset dan desain platform pengganti situs lama (Pengumuman, Keanggotaan, Event, LMS). Status: kode belum dibangun | Product Engineer |
 | Nov 2026 – sekarang | SIM Faskes: riset dan spesifikasi sistem klinik dan apotek dari satu data. Status: belum ada kode | Product Engineer |
 | Nov 2026 | PT Kharisma Andal Raya: sistem merek dan situs perusahaan, kharisma-andal-raya.pages.dev | Merek dan situs |
-| Des 2026 – sekarang | IDGroup — teknologi identitas (perangkat, AI biometrik, infrastruktur) untuk bank, instansi pemerintah, dan operator telekomunikasi; menyusun standar engineering tim dan melatih tim memakai AI dalam development | Engineering Manager & AI Trainer |
+| Des 2026 – sekarang | IDLINK (PT IDLINK Nusantara Terpadu) — teknologi identitas (perangkat, AI biometrik, infrastruktur) untuk bank, instansi pemerintah, dan operator telekomunikasi; memegang seluruh teknologi IDLINK termasuk keputusan teknis bersama klien, menyusun standar engineering tim, dan melatih tim memakai AI dalam development | Interim CTO |
+| Des 2026 – sekarang | IDGroup — grup di balik IDLINK dan IDPAY; IT grup: infrastruktur cloud, source code, dan keamanan | IT Manager |
 
 Sistem HSE Siloam International Hospitals (Software Architect, 6 engineer, 500+ pengguna harian) dan HRIS
 PrimaSejahtera untuk PT PKSS (50.000+ pengguna) belum bertanggal di CV maupun landing.
@@ -201,7 +207,7 @@ LinkedIn boleh menyebut nama klien.
 
 Headline:
 
-> I help business owners grow with AI & systems | Founder, Skolain | Engineering Manager & AI Trainer, IDGroup | Forward Deployed Engineer | 6+ yrs building for BRI, Telkom & Siloam 🇮🇩🇵🇸
+> I help business owners grow with AI & systems | Interim CTO, IDLINK | Founder, Skolain | Forward Deployed Engineer | 6+ yrs building for BRI, Telkom & Siloam 🇮🇩🇵🇸
 
 About:
 
@@ -216,7 +222,7 @@ About:
 > • Took Skolain, my school platform, from zero to 1,600+ active users
 > • Grew an engineering team from 7 to 30+
 >
-> Today I'm the founder of Skolain, Engineering Manager and AI Trainer at IDGroup, Technology Partner and AI Trainer at a multi-brand beauty group, and AI Trainer for Coach Rheo's businesses. As an AI trainer I work the way a forward deployed engineer does: I go into the business, take apart the work that repeats, build AI workflows that solve it, and train the owner and team until they can build and change those workflows themselves.
+> Today I'm Interim CTO at IDLINK and IT Manager at IDGroup, the group behind IDLINK and IDPAY. I'm also the founder of Skolain, Technology Partner and AI Trainer at a multi-brand beauty group, and AI Trainer for Coach Rheo's businesses. As an AI trainer I work the way a forward deployed engineer does: I go into the business, take apart the work that repeats, build AI workflows that solve it, and train the owner and team until they can build and change those workflows themselves.
 >
 > It started at vocational school: 1st place at the SEAMEO SEAMOLEC Southeast Asia Creative Camp 2019 with Smart Green Garden, an automatic IoT plant-watering system; 1st place at Kamp Kreatif SMK Indonesia 2019 (Ministry of Education) with Ngajar, a two-way classroom app; and 1st place at PermataYouthPreneur 2020 with Bayar, a fintech app.
 >
