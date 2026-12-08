@@ -67,9 +67,10 @@ GitHub memakai alias umum supaya tautannya tidak memuat nama klien.
   Agustus 2026).
 - **Interim CTO di IDLINK dan IT & AI Manager di IDGroup** (keputusan pemilik 8 Desember 2026, menggantikan
   "Engineering Manager & AI Trainer, IDGroup"; disesuaikan 9 Desember 2026 dengan kartu nama dari Pak Adrian:
-  "Chief Technical Officer" di IDLINK dan "IT & AI Manager" di IDGroup). Di LinkedIn ditulis dua entri: "Interim
-  Chief Technical Officer" di PT. IDLINK NUSANTARA TERPADU dan "IT & AI Manager" di IDGroup; headline memakai
-  "Interim CTO, IDLINK". "Interim" tetap dipakai sampai jabatan permanen resmi, atas keputusan pemilik. Email kerja
+  "IT & AI Manager" di IDGroup). Di LinkedIn ditulis dua entri: "Interim Chief Technology Officer" di PT. IDLINK
+  NUSANTARA TERPADU dan "IT & AI Manager" di IDGroup; headline memakai "Interim CTO, IDLINK". Kartu nama IDLINK
+  menulis "Chief Technical Officer", tetapi pemilik memutuskan "Technology" (9 Desember 2026), jadi "Technical" tidak
+  dipakai. "Interim" tetap dipakai sampai jabatan permanen resmi, atas keputusan pemilik. Email kerja
   utama pindah ke domain id-group.co.id; email kerja tidak ditulis di materi publik.
 - **AI Trainer** (keputusan pemilik 7 Desember 2026, menggantikan "AI Learning Partner") ditulis dari sudut pandang
   Forward Deployed Engineer: Oman masuk ke bisnisnya, membedah pekerjaan yang berulang, membangun alur kerja AI untuk
