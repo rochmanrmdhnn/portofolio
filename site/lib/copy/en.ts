@@ -182,7 +182,7 @@ export const EN: Copy = {
         year: "2026",
         range: "2025 to 2026",
         title: "June 2026: I stopped being a guest in other people's products.",
-        body: "I founded Skolain. On August 8, 2026 I graduated from Binus with an S.Kom. bachelor's degree in Information Systems, GPA 3.85, magna cum laude, after four years of study without once stopping work. In December 2026 I joined IDGroup, an identity technology company serving banks, government agencies and telcos, as Engineering Manager and AI Trainer.",
+        body: "I founded Skolain. On August 8, 2026 I graduated from Binus with an S.Kom. bachelor's degree in Information Systems, GPA 3.85, magna cum laude, after four years of study without once stopping work. In December 2026 I became Interim CTO at IDLINK, an identity technology company serving banks, government agencies and telcos, and IT Manager at IDGroup, the group behind it.",
         note: "what I learned: deciding what to build matters more than how neatly it's built",
         media: { kind: "video", src: "/assets/wisuda.mp4", poster: "/assets/wisuda-poster.jpg", w: 720, h: 1280, label: "Binus graduation procession" },
       },
