@@ -182,7 +182,7 @@ export const ID: Copy = {
         year: "2026",
         range: "2025 sampai 2026",
         title: "Juni 2026: berhenti jadi tamu di produk orang lain.",
-        body: "Mendirikan Skolain. Lulus S.Kom. Sistem Informasi Binus pada 8 Agustus 2026, IPK 3,85, Magna Cum Laude, setelah empat tahun kuliah tanpa pernah berhenti bekerja. Desember 2026, saya menjadi Interim CTO di IDLINK, perusahaan teknologi identitas untuk bank, instansi pemerintah, dan operator telekomunikasi, sekaligus IT & AI Manager di IDGroup, grup di baliknya.",
+        body: "Mendirikan Skolain. Lulus S.Kom. Sistem Informasi Binus pada 8 Agustus 2026, IPK 3,85, Magna Cum Laude, setelah empat tahun kuliah tanpa pernah berhenti bekerja. Desember 2026, saya menjadi CTO di IDLINK, perusahaan teknologi identitas untuk bank, instansi pemerintah, dan operator telekomunikasi, sekaligus IT & AI Manager di IDGroup, grup di baliknya.",
         note: "di sini saya belajar: memilih apa yang dibangun lebih menentukan daripada seberapa rapi membangunnya",
         media: { kind: "video", src: "/assets/wisuda.mp4", poster: "/assets/wisuda-poster.jpg", w: 720, h: 1280, label: "Prosesi wisuda Binus" },
       },
